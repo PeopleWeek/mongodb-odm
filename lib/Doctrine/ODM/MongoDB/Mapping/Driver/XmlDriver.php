@@ -846,7 +846,8 @@ class XmlDriver extends FileDriver
     {
         $result = [];
 
-        $this->validateSchema($file);
+        // Avoid validating the schema to allow using doctrine extensions
+        // $this->validateSchema($file);
 
         $xmlElement = simplexml_load_file($file);
 
